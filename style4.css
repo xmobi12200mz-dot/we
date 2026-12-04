@@ -1,0 +1,603 @@
+@charset "utf-8";
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+body{
+	direction:rtl;
+	font-family: tahoma;
+	background: #f9f4f6;
+	color: #57001d;
+}
+.header {
+	width: 100%;
+}
+.header img{
+	width: 100%;
+	display: block;
+}
+.container {
+    display: flex;
+    gap: 10px;
+    padding: 4px 9px 0;
+    min-height: auto;
+    margin-bottom: 0;
+}
+
+
+.content{
+	flex: 1;
+	background: #ffffff;
+	border: 2px solid #e6cdd6;
+	border-radius: 13px;
+	padding: 42px;
+	min-height: 418px;
+}
+.content h2{
+	color: #690022;
+	font-size: 23px;
+	margin-bottom: 22px;
+}
+.content p{
+	color: #351521;
+	font-size: 16px;
+	line-height: 2.3;
+	text-align: justify;
+	margin-bottom: 44px;
+}
+/* منوی سمت راست */
+
+.sidebar {
+    width: 24%;
+    min-width: 250px;
+    background: #59001F;
+    border-radius: 13px;
+    padding: 18px 13px;
+    min-height: 418px;
+}
+
+/* تمام گزینه های منو */
+
+.sidebar a {
+    display: block;
+    width: 100%;
+    height: 51px;
+    line-height: 51px;
+    text-align: center;
+    text-decoration: none;
+    color: #700C2D;
+    font-size: 16px;
+    font-weight: bold;
+    background: linear-gradient(
+        to bottom,
+        #FFFFFF,
+        #F1DDE4
+    );
+    border-radius: 10px;
+    margin-bottom: 9px;
+    transition: none;
+}
+
+/* جلوگیری از تغییر رنگ هنگام رفتن موس */
+
+.sidebar a:hover,
+.sidebar a:focus,
+.sidebar a:active,
+.sidebar a:first-child {
+    background: linear-gradient(
+        to bottom,
+        #FFFFFF,
+        #F1DDE4
+    );
+    color: #700C2D;
+    font-weight: bold;
+    transform: none;
+    filter: none;
+    opacity: 1;
+}
+
+.footer {
+	width: 100%;
+}
+.footer img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+@media screen and (max-width: 768px) {
+
+    .container {
+        flex-direction: column;
+    }
+
+    .content,
+    .sidebar {
+        width: 100%;
+    }
+
+    .sidebar {
+        min-width: 0;
+    }
+
+    .content {
+        padding: 25px 18px;
+    }
+
+    .content h2 {
+        font-size: 19px;
+    }
+
+    .content p {
+        font-size: 14px;
+    }
+
+}
+/* بزرگ‌تر کردن نوشته‌های صفحه اصلی */
+
+.content {
+    font-size: 20px;
+    line-height: 2.2;
+}
+
+.content p {
+    font-size: 20px;
+    line-height: 2.2;
+}
+
+.content h2 {
+    font-size: 25px;
+}
+
+.content h3 {
+    font-size: 21px;
+}
+
+
+
+	
+	
+@media screen and (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .content,
+    .sidebar {
+        width: 100%;
+    }
+
+    .sidebar {
+        min-width: 0;
+    }
+}
+	/* استایل صفحه معرفی رشته‌ها */
+
+.content .page-title {
+    text-align: center;
+    color: #690022;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #e6cdd6;
+    margin-bottom: 25px;
+}
+
+.content .page-intro {
+    color: #351521;
+    line-height: 2.4;
+    margin-bottom: 30px;
+    text-align: justify;
+}
+
+.content .major {
+    margin-bottom: 25px;
+}
+
+.content .major-title {
+    background: #f3edf0;
+    color: #690022;
+    border-right: 5px solid #8b3150;
+    border-radius: 8px;
+    padding: 12px 18px;
+    margin-bottom: 12px;
+    font-size: 21px;
+}
+
+.content .major p {
+    color: #351521;
+    font-size: 18px;
+    line-height: 2.3;
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+@media screen and (max-width: 768px) {
+
+    .content .major-title {
+        font-size: 18px;
+    }
+
+    .content .major p {
+        font-size: 15px;
+    }
+
+}
+	/* طراحی صفحه معرفی هنرستان */
+
+.content .school-title {
+    color: #690022;
+    font-size: 25px;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #a45a70;
+}
+
+.content .school-intro {
+    font-size: 17px;
+    line-height: 2.5;
+    margin-bottom: 28px;
+}
+
+.content .school-goals-title {
+    background: #f0f0f0;
+    color: #76283f;
+    font-size: 21px;
+    padding: 12px 18px;
+    border-right: 5px solid #963b59;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.content .school-goals p {
+    font-size: 17px;
+    line-height: 2.5;
+    margin-bottom: 12px;
+    color: #555;
+}
+
+@media screen and (max-width: 768px) {
+    .content .school-title {
+        font-size: 21px;
+    }
+
+    .content .school-intro,
+    .content .school-goals p {
+        font-size: 15px;
+    }
+}
+/* طراحی گالری تصاویر */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.gallery-card {
+    width: 100%;
+    height: 210px;
+    overflow: hidden;
+    border: 2px solid #e8cbd5;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(90, 0, 35, 0.12);
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.content .page-title {
+    color: #690022;
+    font-size: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #a45a70;
+    margin-bottom: 20px;
+}
+/* طراحی گالری تصاویر */
+
+
+
+
+/* ===== تنظیم کامل صفحه گالری ===== */
+
+.container {
+    display: flex !important;
+    flex-direction: row !important;
+    gap: 10px !important;
+    padding: 4px 9px 0 !important;
+    align-items: stretch;
+}
+
+.content {
+    flex: 1 !important;
+    min-width: 0;
+    padding: 25px !important;
+    min-height: 418px !important;
+    background: white;
+    border-radius: 13px;
+}
+
+.sidebar {
+    width: 24% !important;
+    min-width: 180px !important;
+    max-width: 250px;
+    min-height: 418px !important;
+    padding: 18px 13px !important;
+    background: #59001F;
+    border-radius: 13px;
+}
+
+.sidebar a {
+    height: 51px !important;
+    line-height: 51px !important;
+    margin-bottom: 9px !important;
+    border-radius: 10px !important;
+}
+
+/* عنوان گالری */
+
+.content .page-title {
+    text-align: center !important;
+    font-size: 23px !important;
+    color: #690022;
+    padding: 15px !important;
+    border: 1px solid #c9a5b2 !important;
+    margin-bottom: 18px !important;
+}
+
+/* چهار تصویر مستطیلی */
+
+.gallery-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 17px !important;
+    margin-top: 15px !important;
+}
+
+.gallery-card {
+    width: 100% !important;
+    height: 150px !important;
+    padding: 7px !important;
+    border: 1px solid #e6cdd6 !important;
+    border-radius: 13px !important;
+    background: white;
+    overflow: hidden !important;
+    box-shadow: none !important;
+}
+
+.gallery-card img {
+    width: 100% !important;
+    height: 100% !important;
+    display: block !important;
+    object-fit: cover !important;
+    border-radius: 9px !important;
+}
+
+/* حذف نوشته زیر عکس‌ها */
+
+.gallery-caption {
+    display: none !important;
+}
+
+/* هدر و فوتر */
+
+.header,
+.footer {
+    width: 100%;
+}
+
+.header img,
+.footer img {
+    width: 100%;
+    display: block;
+    height: auto;
+}
+
+/* موبایل */
+
+@media screen and (max-width: 768px) {
+    .container {
+        flex-direction: column !important;
+    }
+
+    .sidebar,
+    .content {
+        width: 100% !important;
+        max-width: none;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 10px !important;
+    }
+
+    .gallery-card {
+        height: 125px !important;
+    }
+}
+
+
+/* ===== تنظيم نمایش در تبلت و موبایل؛ بدون تغییر ظاهر دسکتاپ ===== */
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+.header img,
+.footer img,
+.content img {
+    max-width: 100%;
+    height: auto;
+}
+
+.container,
+.content,
+.sidebar {
+    min-width: 0;
+}
+
+/* تبلت */
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+    .container {
+        width: 100%;
+        gap: 8px !important;
+        padding: 8px !important;
+    }
+
+    .sidebar {
+        width: 25% !important;
+        min-width: 150px !important;
+        max-width: 230px;
+    }
+
+    .content {
+        flex: 1 1 0;
+        min-width: 0;
+        padding: 22px !important;
+    }
+
+    .content p,
+    .content .major p,
+    .content .school-intro,
+    .content .school-goals p {
+        overflow-wrap: anywhere;
+    }
+}
+
+/* گوشی */
+@media screen and (max-width: 768px) {
+    .container {
+        width: 100%;
+        flex-direction: column !important;
+        gap: 10px !important;
+        padding: 8px !important;
+    }
+
+    .content,
+    .sidebar {
+        width: 100% !important;
+        min-width: 0 !important;
+        max-width: none !important;
+    }
+
+    .content {
+        padding: 18px !important;
+        min-height: 0 !important;
+    }
+
+    .sidebar {
+        min-height: 0 !important;
+    }
+
+    .content p {
+        font-size: 15px;
+        line-height: 2.1;
+        margin-bottom: 22px;
+    }
+
+    .content h2,
+    .content .page-title,
+    .content .school-title {
+        font-size: 20px !important;
+    }
+
+    .content .major-title,
+    .content .school-goals-title {
+        font-size: 17px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 10px !important;
+    }
+
+    .gallery-card {
+        height: 125px !important;
+        min-width: 0;
+    }
+}
+
+/* گوشی‌های باریک */
+@media screen and (max-width: 380px) {
+    .content {
+        padding: 13px !important;
+    }
+
+    .gallery-grid {
+        gap: 7px !important;
+    }
+
+    .gallery-card {
+        height: 105px !important;
+    }
+
+    .sidebar a {
+        font-size: 14px;
+    }
+
+
+/* قرار گرفتن منو در کنار محتوا حتی در گوشی */
+
+@media screen and (max-width: 768px) {
+
+    .container {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        gap: 5px !important;
+        padding: 5px !important;
+        align-items: stretch;
+    }
+
+    .sidebar {
+        order: 0 !important;
+        flex: 0 0 30% !important;
+        width: 30% !important;
+        min-width: 0 !important;
+        max-width: none !important;
+        padding: 8px 5px !important;
+        min-height: auto !important;
+    }
+
+    .content {
+        order: 1 !important;
+        flex: 1 1 0 !important;
+        width: 70% !important;
+        min-width: 0 !important;
+        padding: 10px !important;
+    }
+
+    .sidebar a {
+        font-size: 11px !important;
+        height: auto !important;
+        min-height: 42px;
+        line-height: 1.8 !important;
+        padding: 8px 2px !important;
+        overflow-wrap: anywhere;
+    }
+
+    .content h2 {
+        font-size: 16px !important;
+    }
+
+    .content p {
+        font-size: 12px !important;
+        line-height: 2 !important;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr !important;
+    }
+
+    .gallery-card {
+        height: 110px !important;
+    }
+}
